@@ -1,1 +1,1 @@
-https://www.strategy-business.com/media/image/A-Strategists-Guide-to-Blockchain_thumb5_690x400.jpg
+![](https://www.strategy-business.com/media/image/A-Strategists-Guide-to-Blockchain_thumb5_690x400.jpg)
