@@ -1,7 +1,9 @@
-Actors: 
+**Actors: **
 There are 2 actors, the owner (artists/ creators) and the buyer (brands). They have similar capabilities but the only difference is that the buyer does not have a rating attribute: 
 
--The Owner: (attributes)
+-The Owner:
+***
+ (attributes)
 Registration
 Login
 Upload content: uploading content has two part (1) uploading regular content to portfolio, (2) creating ideas for pitches
@@ -23,7 +25,7 @@ Buy content
 Send direct brief 
 Start pitches  
 
-Content
+**Content**
 Each idea or content should be checked for copyrights if posted it will automatically be registered in the blockchain contract corresponding to his wallet (vault) that the user owns, along with all its assets. 
 If the content/ idea is not valid then it will be reject for ‘reworking’  to be resubmitted into the blockchain for verification. 
 
@@ -37,7 +39,7 @@ Video
 Pitch Idea: could be pitch idea (small 200 word synopsis filled in a box)  
 Portfolio: Content (content, or creative assets inside a users vault - could be for sale or not) ---- Portfolio content can be bought through ‘Direct Brief’ or peer-to-peer transaction. 
 
-Registration: There two phases to the registration: 
+**RegistrThereation:**  two phases to the registration: 
 
 -Phase 1 (email and authentication)
 Email (gmail and other) 
