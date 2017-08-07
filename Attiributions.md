@@ -40,7 +40,7 @@ If the content/ idea is not valid then it will be reject for ‘reworking’  to
 * Pitch Idea: could be pitch idea (small 200 word synopsis filled in a box)  
 * Portfolio: Content (content, or creative assets inside a users vault - could be for sale or not) ---- Portfolio content can be bought through ‘Direct Brief’ or peer-to-peer transaction. 
 
-********Registration: ******** 
+**Registration:**
 Two phases to the registration: 
 
 -Phase 1 (email and authentication)
