@@ -1,5 +1,5 @@
-********Introduction: ********
-Glaton is meant to become a place where people can exchange their digital content under the protection of the Ethereum blockchain proof-of-concept. We are still in an early planning stage as we are identifying and shaping our data models.  
+**Introduction:**
+Glaton is an idea sourcing platform. It is meant to become the ideal place where people can crowdsource and exchange digital content under the protection of the Ethereum blockchain proof-of-concept. We are still in an early planning stage as we are identifying and shaping our data models.  
 
 ********Actors:********
 There are 2 actors, the owner (artists/ creators) and the buyer (brands). They have similar capabilities but the only difference is that the buyer does not have a rating attribute: 
@@ -37,8 +37,8 @@ If the content/ idea is not valid then it will be reject for ‘reworking’  to
 * Video 
 
 -Creating Content: Two tiers to creating content 
-* * * * Pitch Idea: could be pitch idea (small 200 word synopsis filled in a box)  
-* * * * Portfolio: Content (content, or creative assets inside a users vault - could be for sale or not) ---- Portfolio content can be bought through ‘Direct Brief’ or peer-to-peer transaction. 
+* Pitch Idea: could be pitch idea (small 200 word synopsis filled in a box)  
+* Portfolio: Content (content, or creative assets inside a users vault - could be for sale or not) ---- Portfolio content can be bought through ‘Direct Brief’ or peer-to-peer transaction. 
 
 ********Registration: ******** 
 Two phases to the registration: 
