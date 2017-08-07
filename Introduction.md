@@ -1,0 +1,2 @@
+**Introduction:**
+Glaton is an idea sourcing platform. It is meant to become the ideal place where people can crowdsource and exchange ideas and digital content under the protection of the Ethereum blockchain proof-of-concept. We are still in an early planning stage as we are identifying and shaping our data models.   
