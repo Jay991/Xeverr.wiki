@@ -1,5 +1,5 @@
 Actors: 
-There are 2 actors in our UML, the owner (artists/ creators) and the buyer (brands). They have similar capabilities but the only difference is that the buyer does not have a rating attribute: 
+There are 2 actors, the owner (artists/ creators) and the buyer (brands). They have similar capabilities but the only difference is that the buyer does not have a rating attribute: 
 
 -The Owner: (attributes)
 Registration
