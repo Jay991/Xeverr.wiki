@@ -33,7 +33,9 @@ Shopping Balance: is shopping credit collected from cancelled orders to be used 
 
 
 
-****Smart Contracts:  ****
+**Smart Contracts:**
+***
+
 
 The Smart Contract
 Think of the smart contract as an live immutable CV. It is suppose to document the information we gather on the sellers. It should contain the following recored data: 
@@ -210,3 +212,6 @@ Delivery Date: TBD
 
 
 
+
+***
+________
