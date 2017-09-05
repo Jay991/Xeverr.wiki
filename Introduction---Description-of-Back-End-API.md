@@ -2,7 +2,7 @@ Xeverr is an open-source decentralized micro job engine base on Ethereum blockch
 
 At the same time the blockchain offers a proof-of-ownership of the content shared within the network. 
 
-Key Elements: 
+****Key Elements:**** 
 
 Gigs: Services offered on the Network. 
 
@@ -33,7 +33,7 @@ Shopping Balance: is shopping credit collected from cancelled orders to be used 
 
 
 
-Smart Contracts:  
+****Smart Contracts:  ****
 
 The Smart Contract
 Think of the smart contract as an live immutable CV. It is suppose to document the information we gather on the sellers. It should contain the following recored data: 
@@ -68,7 +68,7 @@ If a seller does not submit anything then the smart contract registers 1 incompl
 
 
 
-Posting a Job:
+****Posting a Job:****
 
 Perquisites: (information considered by the smart contract to launch an request post in the network that the Buyer needs to fill in) 
 •	Category (graphic design, writing, programming…) 
@@ -78,7 +78,7 @@ Perquisites: (information considered by the smart contract to launch an request 
 
 When the request is posted than the seller can send offers. If the buyer order an offer than he must place the money is his wallet in advance. 
 
-Reward System: 
+****Reward System:**** 
 
 Rating Calculation
 
