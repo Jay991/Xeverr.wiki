@@ -117,7 +117,7 @@ So the cancellation score takes into consideration the sum of cancelation rate o
 
 ## Sales Volume Score: (Normalization by Variance)
 
-All sellers’ sales volume score is recorded constantly on the blockchain but is not taken into consideration until the Seller reaches level 2 where passing on the Pro Level 3 depends on the performance of the network relative to the overall performance of the network. As well as staying in Level 3. 
+All sellers’ sales volume score is recorded constantly on the blockchain but is not taken into consideration until the Seller reaches level 2 where passing on the Pro Level 3 depends on the performance of the seller relative to the overall performance of the network. Same goes for remaining in staying in Level 3. 
 This makes competition very acute at Level 2 and 3, and makes sure the levels are granted based on a fare mathematical bases. 
 
 The sellers sales volume score is set the variance between the mean sales performance on the level and the sales performance of a given sellers.  
