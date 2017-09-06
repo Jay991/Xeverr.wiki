@@ -165,6 +165,7 @@ Example of a fairly light statistical package. Works with numeric arrays, and wi
     mode: 7
     variance: 5.907329333333325
 
+_Source: https://www.npmjs.com/package/stats-lite _
 
 **## Levels Criteria** 
 
