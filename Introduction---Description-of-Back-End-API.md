@@ -1,4 +1,4 @@
-Xeverr is an open-source decentralized micro job engine base on Ethereum blockchain. We use distributed Smart contracts to authenticate transactions and to keep a distributed record of labor that empowers the independent workforce in way that is transparent to the public. 
+Xeverr is an open-source decentralized micro-job engine base on Ethereum blockchain. We use distributed Smart contracts to authenticate transactions and to keep a distributed record of labor that empowers the independent workforce in way that is transparent to the public. 
 
 At the same time the blockchain offers a proof-of-ownership of the content shared within the network. 
 
@@ -138,6 +138,32 @@ Say you have total of 6 Sellers on the network:
 |Total | 2100	| NA | 0 |
 
 According to the current performance of the network Sellers 2 and 3 will meet 50% of the criteria to proceed to ProLevel 3. If the network performs better at Level 3 and seller 2 and 3 don’t meet the performance standrad, the smart contract will downgrade them to Level 2. 
+
+Example of a fairly light statistical package. Works with numeric arrays, and will automatically filter out non-numeric values and attempt to convert string numeric values
+ var stats = require("stats-lite")
+ 
+    var dice = require("dice")
+ 
+    var rolls = []
+    for (var i = 0; i < 3000; i++) {
+      rolls.push(dice.sum(dice.roll("2d6")))
+    }
+ 
+    console.log("sum: %s", stats.sum(rolls))
+    console.log("mean: %s", stats.mean(rolls))
+    console.log("median: %s", stats.median(rolls))
+    console.log("mode: %s", stats.mode(rolls))
+    console.log("variance: %s", stats.variance(rolls))
+    console.log("standard deviation: %s", stats.stdev(rolls))
+    console.log("85th percentile: %s", stats.percentile(rolls, 0.85))
+    console.log("histogram:", stats.histogram(rolls))
+ 
+    /* Your exact numbers may vary, but they should be pretty similar:
+    sum: 21006
+    mean: 7.002
+    median: 7
+    mode: 7
+    variance: 5.907329333333325
 
 
 **## Levels Criteria** 
