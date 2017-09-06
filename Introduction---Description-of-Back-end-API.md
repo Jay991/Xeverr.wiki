@@ -222,7 +222,7 @@ Criteria to move on to Level 2:
 
 * Completed at least 50 individual orders in a 2 month period. 
 * Maintain a 4.5 star rating 
-* Have a low cancellation score (> 30%) 
+* Have a low cancellation score (< 30%) 
  
 
 **Level 2**
