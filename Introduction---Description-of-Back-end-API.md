@@ -2,7 +2,7 @@ Xeverr is an open-source decentralized micro-job engine base on Ethereum blockch
 
 At the same time the blockchain offers a proof-of-ownership of the content shared within the network. 
 
-### ****Key Elements:**** 
+### ****Objects:**** 
 
 **Gigs:** Services offered on the Network. 
 
