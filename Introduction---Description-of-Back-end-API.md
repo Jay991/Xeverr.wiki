@@ -188,13 +188,14 @@ Abilities:
 * Extra Fast services 
 
 Criteria to move on to Level 1:
- 
-| Criteria | Requirements | % of criteria |
+
+
+| Criteria | Requirements | % of Criteria |
 | :---         |     :---:      |          ---: |
-|Rating Score | (4star)>80% | (50%) |
-|Orders completed | > 10 | (25%) |
-|Cancelation rate | < 25% | (10%) |
-|Active days on network | > 30 | (15%) |
+| Rating Score | (4star)>80% | (50%) |
+| Orders completed | > 10 | (25%) |
+| Cancelation rate | < 25% | (10%) |
+| Active days on network | > 30 | (15%) |
 
 * 30 days active on the network 
 * Completed 10 individual orders to different sellers. 
