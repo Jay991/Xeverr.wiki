@@ -30,11 +30,7 @@ At the same time the blockchain offers a proof-of-ownership of the content share
 
 **Shopping Balance:** is shopping credit collected from cancelled orders to be used for purchasing Gigs. 
 
-
-
-
-### **Smart Contracts:**
-
+## **Smart Contract:**
 
 Think of the smart contract as an live immutable CV. It is suppose to document the information we gather on the sellers. It should contain the following recored data on sellers: 
 * The seller's order completed history. (Tasks completed - Organized in pecentages - ex.:60% logo design, 40% Copywriting
@@ -52,7 +48,7 @@ The smart contract would act to insure the level system through the ratings form
 
 Keep in mind the type of content, we intially discussed, that constiute assets on the blockchain: video, audio, images, written content  (in a container or without)- meaning righting a box can be considered a submission. 
 
-**Rules:** ***Subject to further additions***
+## Rules: ***Subject to further additions***
 
 If a buyer accepts an offer from a seller than the time stamp is register on the smart contract. 
 
@@ -69,7 +65,7 @@ If a seller does not submit anything then the smart contract registers 1 incompl
 
 
 
-**### Posting a Job:**
+## Posting a Job:
 
 Perquisites: (information considered by the smart contract to launch an request post in the network that the Buyer needs to fill in) 
 * Category (graphic design, writing, programming…) 
@@ -79,9 +75,9 @@ Perquisites: (information considered by the smart contract to launch an request 
 
 When the request is posted than the seller can send offers. If the buyer orders an offer than he must place the money is his wallet in advance. 
 
-**## Reward System:**
+## **Reward System:**
 
-**Rating Calculation**
+******Rating Calculation******
 
 On the Network, each 5 star rating is 100 percent. Then 1 star rating would be 20%
 
@@ -108,7 +104,8 @@ So a Seller X with a total of 25 orders completed: 
 
 Seller X Rating Score:  2350/25= 94%
 
-**Cancelation Rate Score**
+
+## Cancelation Rate Score
 
 The cancelation score is based on the cancelation rate of a seller relative the community’s average cancelation rate.
 
@@ -116,6 +113,7 @@ Cancellation rate: Cancelation/ Sum 
 
 Cancellation Score Formula: Cancelled:SUM / Opportunity.Opportunity__c:SUM
 So the cancellation score takes into consideration the sum of cancelation rate on the whole network. To portray a score that is fair to behavior on the network.  
+
 
 ## Sales Volume Score: (Normalization by Variance)
 
@@ -136,6 +134,8 @@ Say you have total of 6 Sellers on the network:
 | 5 |	200	| 350   | -150 |
 | 6 |	300	| 350 	| -50 |                                    . 	
 |Total | 2100	| NA | 0 |
+
+
 
 According to the current performance of the network Sellers 2 and 3 will meet 50% of the criteria to proceed to ProLevel 3. If the network performs better at Level 3 and seller 2 and 3 don’t meet the performance standrad, the smart contract will downgrade them to Level 2. 
 
@@ -167,7 +167,9 @@ Example of a fairly light statistical package. Works with numeric arrays, and wi
 
 _Source: https://www.npmjs.com/package/stats-lite _
 
-**## Levels Criteria** 
+Mean Calculation: http://mathjs.org/docs/reference/functions/mean.html
+
+## Levels Criteria
 
 The smart contract would act to insure the level system through the ratings formula, the cancelation rate, and the number of orders taken by a seller at every stage. 
 
