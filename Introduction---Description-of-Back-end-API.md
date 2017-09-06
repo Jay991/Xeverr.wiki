@@ -180,7 +180,6 @@ There are 4 levels to compete for:
 * Pro Level 3
 
 **New Seller**
-
 Abilities:
 
 * 7 active Gigs 
@@ -204,7 +203,6 @@ Criteria to move on to Level 1:
 
 
 **Level 1**
-
 Abilities: 
 
 * 15 active Gigs 
@@ -226,7 +224,6 @@ Criteria to move on to Level 2:
  
 
 **Level 2**
-
 Abilities:
 
 * 20 Active Gigs 
@@ -248,7 +245,7 @@ Criteria to move to Pro Level 3:
 	
  
 **Pro Level 3 **
-
+Abilities 
 •	50 active Gigs
 •	6 Gig Extra (5$, 10$, 20$, 30$, 50$, 60$) 
 •	Send Custom Offers 
@@ -258,7 +255,7 @@ Criteria to stay in Pro Level 3
 			
 | Criteria | Requirements | % of criteria |
 | :---         |     :---:      |          ---: |
-| Rating Score    | (4.7-5)<94%    | (50%)  |
+| Rating Score    | (5)<99%    | (50%)  |
 | Volume Sales      | Var Pass     | (50%)  |
 
 Start Date: Sept 15th 
