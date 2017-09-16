@@ -1,6 +1,6 @@
 # Brief Intro: 
 
-Xeverr is a reputation system powered by smart contracts in an Ethereum blockchain that empowers the independent workforce. The way it works is that it consolidates all the fragmented information (performance, rating score, revenue generated) about independent workers on different platforms on a decentralized database. 
+Xeverr is a reputation system powered by smart contracts in an Ethereum blockchain built to empower the independent workforce. The way it works is that it consolidates all the fragmented information (performance, rating score, revenue generated) about independent workers on different platforms on a decentralized database. 
 
 For the user: Once the data is migrated from the other platforms, it then integrates into the smart contract based reward system and derives a consolidated performance measure of all platforms corresponding to each user  – An Immutable live CV. 
 
