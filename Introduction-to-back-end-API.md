@@ -100,7 +100,7 @@ Consider the below sellers on level 2 with the following ratings:
 |Total  | 375 |	    |0 |						
 
 
-According to the current performance of the network on the Level 2, Users 2, 3, and 4 will move on to the next level.  If the network performs better or differently users 1, 3 , and 5 might not make the cut of the next level.
+According to the current performance of the network on the Level 2, Users 2, 3, and 4 will not move on to the next level.  If the network performs better or differently users 1, 5, and 6 might make the cut of the next level.
 
 
 
