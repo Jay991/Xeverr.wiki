@@ -1,4 +1,4 @@
-# Architecture Overview: 
+# Architecture Brief Overview: 
 
 Xeverr is a reputation system powered by smart contracts in an Ethereum blockchain built to empower the independent workforce. The way it works is that it consolidates all the fragmented information (performance, rating score, revenue generated) about independent workers on different platforms on a decentralized database. 
 
