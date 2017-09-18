@@ -11,7 +11,7 @@ All the database will be stored on a private permissioned Ethereum Blockchain th
 * The reward system governing 
 * The database storage (spread on to different users) 
 
-# Main Elements: 
+## Main Elements: 
 
 **The Asset:**  The asset is 1 user’s database. 
 There are Seller and Buyer users. 
