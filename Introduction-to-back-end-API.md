@@ -55,11 +55,12 @@ Think of the smart contract as a live immutable CV. It is suppose to document th
 
 ## Record users’ history: 
 
-a. History of overall performance 
-b. Ratings History 
-c. Contribution History 
-d. Calculate average rating of the User. 
-User Av. Rating = SUM of all /Number of Rating 
+* History of overall performance 
+* Ratings History 
+* Contribution History 
+* Calculate average rating of the User. _(User Av. Rating = SUM of all /Number of Rating)_ 
+* Calculate overall performance score. 
+
 
 ## Calculate overall performance score:
 
