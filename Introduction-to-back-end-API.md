@@ -31,7 +31,7 @@ Data entry to the blockchain is done by users giving permission to access their 
 * Github 
 * Upwork 
 * E-bay 
-* Simply 
+* Simply Hired 
 
 Data entry permits to the blockchain could change as users add more associated accounts to the blockchain.
 Associated accounts can be plugged and unplugged, but the history data stays on the blockchain.
