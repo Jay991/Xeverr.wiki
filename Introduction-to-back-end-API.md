@@ -77,11 +77,11 @@ Each user could move up the levels based on their overall performance score
 
 There are 4 Levels users (sellers and buyers) could rise t: 
 
-1.Beginner Level: Overall performance of 0 – 25% (criteria based on by reaching the needed score)
-2.Level 1: 25% - 50% (criteria based on by reaching the needed score)
-3.Level 2: 50% - 75% (criteria based on by reaching the needed score)
-4.Level 3: 75% - 90% (Criteria based on Standard Variance)
-5.Level Pro: 90 % - 100% (Criteria based on Standard Variance) 
+* Beginner Level: Overall performance of 0 – 25% (criteria based on by reaching the needed score)
+* Level 1: 25% - 50% (criteria based on by reaching the needed score)
+* Level 2: 50% - 75% (criteria based on by reaching the needed score)
+* Level 3: 75% - 90% (Criteria based on Standard Variance)
+* Level Pro: 90 % - 100% (Criteria based on Standard Variance) 
 
 
 ### Calculation method after level 2 
