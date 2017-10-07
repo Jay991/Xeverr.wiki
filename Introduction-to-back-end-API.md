@@ -32,6 +32,7 @@ Data entry to the blockchain is done by users giving permission to access their 
 * Upwork 
 * E-bay 
 * Simply Hired 
+* Task Rabit 
 
 Data entry permits to the blockchain could change as users add more associated accounts to the blockchain.
 Associated accounts can be plugged and unplugged, but the history data stays on the blockchain.
