@@ -33,6 +33,9 @@ Data entry to the blockchain is done by users giving permission to access their 
 * E-bay 
 * Simply Hired 
 * Task Rabit 
+____________________________
+* MVP2: Facebook Graph API (to extract reputation data of organizations and groups) 
+____________________________
 
 Data entry permits to the blockchain could change as users add more associated accounts to the blockchain.
 Associated accounts can be plugged and unplugged, but the history data stays on the blockchain.
@@ -104,6 +107,37 @@ Consider the below sellers on level 2 with the following ratings:
 
 According to the current performance of the network on the Level 2, Users 2, 3, and 4 will not move on to the next level. If the network performs better or differently users 1, 5 , and 6 might overtake their peers to the next level. 
 
+     var stats = require("stats-lite")
+ 
+     var dice = require("dice")
+ 
+     var rolls = []
+     for (var i = 0; i < 3000; i++) {
+       rolls.push(dice.sum(dice.roll("2d6")))
+     }
+ 
+     console.log("sum: %s", stats.sum(rolls))
+     console.log("mean: %s", stats.mean(rolls))
+     console.log("median: %s", stats.median(rolls))
+     console.log("mode: %s", stats.mode(rolls))
+     console.log("variance: %s", stats.variance(rolls))
+     console.log("standard deviation: %s", stats.stdev(rolls))
+     console.log("85th percentile: %s", stats.percentile(rolls, 0.85))
+     console.log("histogram:", stats.histogram(rolls))
+ 
+     /* Your exact numbers may vary, but they should be pretty similar:
+     sum: 21006
+     mean: 7.002
+     median: 7
+     mode: 7
+     variance: 5.907329333333325
+     standard deviation: 2.430499811424252
+     85th percentile: 10
+     histogram { values: [ 86, 159, 253, 335, 907, 405, 339, 270, 146, 100 ],
+       bins: 10,
+       binWidth: 1.05,
+       binLimits: [ 1.75, 12.25 ] }
+     */
 
 
 
