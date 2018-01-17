@@ -1,4 +1,4 @@
-Welcome to the Galton-Official wiki!
+Welcome to the Xeverr wiki!
 
 Documents that we are working for searching
 
