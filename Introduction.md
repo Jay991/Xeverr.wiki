@@ -23,18 +23,6 @@ A user could be both a seller and a buyer.
 
 The database does not stay in a finite state as the smart contracts update the network based on cumulative calculation of gathered ratings. 
 
-**Associated Accounts:** Data entry to the Blockchain: 
-Data entry to the blockchain is done by users giving permission to access their rating data from different platform. Platforms to be optionally accessed: 
-* Freelancer 
-* Uber 
-* Airbnb 
-* Github 
-* Upwork 
-* E-bay 
-* Simply Hired 
-* Task Rabit 
-____________________________
-* MVP2: Facebook Graph API (to extract reputation data of organizations and groups) 
 ____________________________
 
 Data entry permits to the blockchain could change as users add more associated accounts to the blockchain.
